@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "AI in Action",
-    "owner": "Your Name",
-    "initials": "YN",
-    "subtitle": "My automation & AI wins",
-    "lastUpdated": "2026-01-01T00:00:00Z",
+    "owner": "Christian Staley",
+    "initials": "CS",
+    "subtitle": "Support automation & AI wins",
+    "lastUpdated": "2026-07-15T00:00:00Z",
     "status": "online",
     "links": []
   },
@@ -176,7 +176,7 @@
   "activity": [
     {
       "timestamp": "2026-03-02T09:00:00Z",
-      "event": "Ticket Tagger went live — auto-tagging inbound support tickets.",
+      "event": "Ticket Tagger went live \u2014 auto-tagging inbound support tickets.",
       "type": "deploy"
     },
     {
@@ -195,8 +195,8 @@
       "date": "2026-03",
       "verification": "estimated",
       "unattended": true,
-      "icon": "🏷️",
-      "description": "A small script that reads each new support ticket and applies the right category tags automatically, so the queue is already sorted when an agent shows up. SAMPLE PROJECT — replace this with one of your own.",
+      "icon": "\ud83c\udff7\ufe0f",
+      "description": "A small script that reads each new support ticket and applies the right category tags automatically, so the queue is already sorted when an agent shows up. SAMPLE PROJECT \u2014 replace this with one of your own.",
       "impact": [
         "Tickets arrive pre-sorted instead of untagged",
         "Agents skip the manual triage step",
@@ -208,7 +208,7 @@
         "per": "ticket",
         "frequency": "~50/week",
         "activeFrom": "2026-03-01",
-        "calculation": "~2 min manual tagging × ~50 tickets/wk = ~100 min/wk. Estimated from ticket volume — not yet instrumented, hence the 'estimated' badge."
+        "calculation": "~2 min manual tagging \u00d7 ~50 tickets/wk = ~100 min/wk. Estimated from ticket volume \u2014 not yet instrumented, hence the 'estimated' badge."
       },
       "tech": [
         "Python",
@@ -226,11 +226,11 @@
       "date": "2026-02",
       "verification": "measured",
       "unattended": false,
-      "icon": "🧹",
-      "description": "A one-shot script that sorted and archived 1,200 stale messages that had been piling up for months. Ran once, did the job, done. SAMPLE PROJECT — replace with your own one-time win.",
+      "icon": "\ud83e\uddf9",
+      "description": "A one-shot script that sorted and archived 1,200 stale messages that had been piling up for months. Ran once, did the job, done. SAMPLE PROJECT \u2014 replace with your own one-time win.",
       "impact": [
         "A months-old backlog cleared in a single run",
-        "No recurring maintenance — it was a one-time job"
+        "No recurring maintenance \u2014 it was a one-time job"
       ],
       "timeSaved": {
         "weeklyMinutes": 0,
@@ -247,13 +247,13 @@
       "id": "standup-summarizer",
       "publish": true,
       "name": "Standup Summarizer",
-      "tagline": "Auto-notes for the daily standup — retired, and proud of it",
+      "tagline": "Auto-notes for the daily standup \u2014 retired, and proud of it",
       "status": "retired",
       "date": "2026-02",
       "verification": "estimated",
       "unattended": true,
-      "icon": "📝",
-      "description": "Summarized each daily standup into shared notes. Retired when the team switched to async written updates and no longer needed it. Kept on the board because the graveyard is honest. SAMPLE PROJECT — replace or delete.",
+      "icon": "\ud83d\udcdd",
+      "description": "Summarized each daily standup into shared notes. Retired when the team switched to async written updates and no longer needed it. Kept on the board because the graveyard is honest. SAMPLE PROJECT \u2014 replace or delete.",
       "impact": [
         "Standup notes wrote themselves while it ran",
         "Retired cleanly when the workflow changed"
@@ -265,7 +265,7 @@
         "frequency": "3/week",
         "activeFrom": "2026-02-01",
         "activeUntil": "2026-05-15",
-        "calculation": "~15 min × 3 standups/wk while running. Stopped accruing on 2026-05-15 when it was retired — the chart flattens there on purpose."
+        "calculation": "~15 min \u00d7 3 standups/wk while running. Stopped accruing on 2026-05-15 when it was retired \u2014 the chart flattens there on purpose."
       },
       "tech": [
         "Python",
