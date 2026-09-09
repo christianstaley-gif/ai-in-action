@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data.json")
-SERIES_START = date(2026, 1, 1)  # set to your first project's month (YYYY, M, 1)
+SERIES_START = date(2026, 3, 1)  # set to your first project's month (YYYY, M, 1)
 
 
 def parse_day(s, default=None):
